@@ -19,6 +19,7 @@ testWithFixture.describe("Adding Company Tests", () => {
       
 
         //Basic Checks
+        //tests
         expect(response.status()).toEqual(200);
         expect(response.headers()['content-type']).toMatch(/application\/json/);
         expect(typeof jsonData.id).toBe("number");
